@@ -16,7 +16,7 @@ Wouldn't it be nice if such problems vanished from our programming life? Yes it 
 
 **This semester's Git Night event is arranged in two sessions.**
 
-| Session   | Date         | Title            | Perspective Audience                                  |
+| Session   | Date         | Title            | Prospective Audience                                  |
 | :-------: | :----------: | :--------------: | ----------------------------------------------------- |
 | Session 1 | 9 NOV (Mon)  | Introductory Git | those who are new to Git or wish to review the basics
 | Session 2 | 11 NOV (Wed) | Intermediate Git | those who would like to know why EVERY company uses Git
