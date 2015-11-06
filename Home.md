@@ -1,18 +1,9 @@
 # Legitimate
+
 ```
 OCCS Git Nights Fall 2015  
 by Katherine Chan and Alix Ryu
 ```
-
-You may be asking yourself "Why do I need to learn Git?"
-
-Imagine:  
-*You are coding. You make big changes to your code. Your code doesn't run. You need to undo everything. Your hours of effort will have been in vain. But your code doesn't run. You have no choice.*
-
-Now imagine this:  
-*You are coding as a group. Each member is coding on their own. You put the code together. Your code doesn't run. No one knows the problem, nor can anyone fix it. Eventually, only one person is in front of the keyboard. All others are just watching. You don't see the point of a group project.*
-
-Wouldn't it be nice if such problems vanished from our programming life? Yes it would. That is why you need Git. Come to our Git nights and learn to use this legitimate tool!
 
 **This semester's Git Night event is arranged in two sessions.**
 
